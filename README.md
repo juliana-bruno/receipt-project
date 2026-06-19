@@ -1,2 +1,2 @@
 # receipt-project
-receipt displays groceries, cost, and quantity
+User enters groceries, cost, and quantity for the receipt. The receipt displays groceries, cost, quantity, and the total.
