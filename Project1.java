@@ -22,7 +22,7 @@ public class Project1 {
 		
 		System.out.println("Enter the quantity of item 1: ");
 		int item1Quantity = keyboard.nextInt();
-		keyboard.nextLine();  //Gabriella and I had the same question about this and she joined the Open Lab and explained it to me
+		keyboard.nextLine();
 		double item1Total = item1Cost * item1Quantity;
 		
 		
